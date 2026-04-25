@@ -1,4 +1,5 @@
-package at.game.tetris;
+package at.game.blockcombinationgame;
+
 
 import com.badlogic.gdx.Input.Keys;
 import com.badlogic.gdx.math.Vector3;

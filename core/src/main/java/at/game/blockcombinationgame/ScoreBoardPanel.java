@@ -1,4 +1,5 @@
-package at.game.tetris;
+package at.game.blockcombinationgame;
+
 
 import javax.swing.*;
 import javax.swing.table.DefaultTableCellRenderer;

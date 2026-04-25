@@ -1,4 +1,4 @@
-package at.game.tetris;
+package at.game.blockcombinationgame;
 
 import com.badlogic.gdx.graphics.Color;
 
